@@ -1,0 +1,12 @@
+[package]
+name = "cpu-bus"
+version = "0.1.0"
+edition = "2024"
+description = "Bus and CPU traits shared by the cpu-* emulator cores"
+repository = "https://github.com/leirn/cpu-bus"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["emulator", "bus", "cpu"]
+categories = ["emulators", "no-std"]
+
+[dependencies]
